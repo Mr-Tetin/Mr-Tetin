@@ -53,7 +53,6 @@ Hub simples de rede que faz pequenos mapeamentos, como sistema atual, IP e infor
 <br /><br />
 <a href="https://github.com/Mr-Tetin/PayBack">🔗 Ver repositório</a>
 </td>
-<td width="33%"></td>
 </tr>
 </table>
 
